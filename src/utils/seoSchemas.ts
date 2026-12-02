@@ -54,7 +54,7 @@ export function buildPackageSchema(pkg: any, path: string) {
         "@type": "TravelAgency",
         "name": "VK Vacations",
         "url": DOMAIN,
-        "telephone": "+91-9384957775"
+        "telephone": "+91-9087615708"
       }
     },
     ...((pkg.rating && (pkg.reviewsCount || pkg.reviewCount))
@@ -72,7 +72,7 @@ export function buildPackageSchema(pkg: any, path: string) {
       "@type": "TravelAgency",
       "name": "VK Vacations",
       "url": DOMAIN,
-      "telephone": "+91-9384957775"
+      "telephone": "+91-9087615708"
     }
   };
 }
@@ -102,7 +102,7 @@ export function buildTempleTourSchema(tour: any, path: string) {
         "@type": "TravelAgency",
         "name": "VK Vacations",
         "url": DOMAIN,
-        "telephone": "+91-9384957775"
+        "telephone": "+91-9087615708"
       }
     },
     ...((tour.rating && tour.reviewsCount)
@@ -119,7 +119,7 @@ export function buildTempleTourSchema(tour: any, path: string) {
       "@type": "TravelAgency",
       "name": "VK Vacations",
       "url": DOMAIN,
-      "telephone": "+91-9384957775"
+      "telephone": "+91-9087615708"
     }
   };
 }

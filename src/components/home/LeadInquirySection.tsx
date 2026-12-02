@@ -261,7 +261,7 @@ export const LeadInquirySection: React.FC = () => {
                         required
                         value={formData.phone}
                         onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                        placeholder="e.g. +91 9384957775"
+                        placeholder="e.g. +91 98765 43210"
                         className="w-full bg-[#F8FAFC] border border-slate-300 rounded-xl px-3.5 py-2.5 text-xs text-[#142238] placeholder:text-slate-400 focus:outline-none focus:border-[#0866D9]"
                       />
                     </div>

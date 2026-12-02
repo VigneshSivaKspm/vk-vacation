@@ -72,7 +72,7 @@ export const Contact: React.FC = () => {
     <div className="pt-28 pb-24 bg-[#F8FAFC]">
       <SEOHead
         title="Contact VK Vacations — Chennai Travel Desk, Phone & Head Office"
-        description="Contact VK Vacations travel consultants. Call +91 9384957775, chat on WhatsApp or visit our Cathedral Road, Chennai office for customized international and domestic vacation planning."
+        description="Contact VK Vacations travel consultants. Call +91 90876 15708, chat on WhatsApp or visit our Cathedral Road, Chennai office for customized international and domestic vacation planning."
         keywords={["Contact VK Vacations", "VK Vacations phone number", "travel agency Chennai address", "holiday consultant Cathedral Road", "tour operator contact"]}
         canonical="/contact"
         ogImage="/android-chrome-512x512.png"
@@ -253,7 +253,7 @@ export const Contact: React.FC = () => {
                       required
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                      placeholder="e.g. +91 9384957775"
+                      placeholder="e.g. +91 98765 43210"
                       className="w-full bg-[#F8FAFC] border border-slate-300 rounded-xl px-3.5 py-2.5 text-xs text-[#142238] focus:outline-none focus:border-[#0866D9]"
                     />
                   </div>
