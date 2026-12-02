@@ -142,23 +142,6 @@ export const HeroSection: React.FC = () => {
         </div>
       ))}
 
-      {/* Slide Navigation Arrows */}
-      <button
-        onClick={prevSlide}
-        className="hidden md:flex absolute left-6 top-1/2 -translate-y-1/2 z-20 w-12 h-12 rounded-full bg-white/10 hover:bg-white/25 text-white items-center justify-center backdrop-blur-md transition-all cursor-pointer border border-white/20"
-        aria-label="Previous Slide"
-      >
-        <ChevronLeft size={24} />
-      </button>
-
-      <button
-        onClick={nextSlide}
-        className="hidden md:flex absolute right-6 top-1/2 -translate-y-1/2 z-20 w-12 h-12 rounded-full bg-white/10 hover:bg-white/25 text-white items-center justify-center backdrop-blur-md transition-all cursor-pointer border border-white/20"
-        aria-label="Next Slide"
-      >
-        <ChevronRight size={24} />
-      </button>
-
       {/* Main Content Hero Area */}
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-36 pb-12 flex-1 flex flex-col justify-center">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
@@ -206,6 +189,24 @@ export const HeroSection: React.FC = () => {
                   <Sparkles size={16} />
                   <span>PLAN MY TRIP</span>
                 </button>
+
+                {/* Slide Navigation Arrows (inline so they never cover the text) */}
+                <div className="flex items-center gap-2">
+                  <button
+                    onClick={prevSlide}
+                    className="w-10 h-10 rounded-full bg-white/10 hover:bg-white/25 text-white flex items-center justify-center backdrop-blur-md transition-all cursor-pointer border border-white/20"
+                    aria-label="Previous Slide"
+                  >
+                    <ChevronLeft size={20} />
+                  </button>
+                  <button
+                    onClick={nextSlide}
+                    className="w-10 h-10 rounded-full bg-white/10 hover:bg-white/25 text-white flex items-center justify-center backdrop-blur-md transition-all cursor-pointer border border-white/20"
+                    aria-label="Next Slide"
+                  >
+                    <ChevronRight size={20} />
+                  </button>
+                </div>
               </div>
 
               {/* Trust Indicators */}
